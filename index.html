@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ficciones</title>
+  <meta name="description" content="ficciones · banda de mar del plata. fechas y nuestro ep «te perdiste todo».">
+  <meta property="og:title" content="ficciones">
+  <meta property="og:description" content="todo recuerdo es ficción. fechas y nuestro ep «te perdiste todo».">
+  <meta property="og:image" content="img/te-perdiste-todo.jpg">
+  <meta name="theme-color" content="#1d1f4b">
+  <link rel="icon" href="img/te-perdiste-todo.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@1&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+  <svg class="defs" aria-hidden="true">
+    <!-- borde gastado para el nombre, como en la tapa -->
+    <filter id="gastado">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed="4" result="ruido"/>
+      <feDisplacementMap in="SourceGraphic" in2="ruido" scale="3.2"/>
+    </filter>
+  </svg>
+
+  <div class="marco">
+    <p class="chico arriba"><span>editado grabado y producido con amor</span><span>mar del plata</span></p>
+
+    <header class="portada">
+      <img class="foto" src="img/te-perdiste-todo.jpg" alt="">
+      <div class="sombra"></div>
+      <h1 class="nombre">ficciones</h1>
+      <p class="lema">todo recuerdo es ficción, todo va a ser mejor, todo pasa por algo.</p>
+      <nav class="menu">
+        <a href="#fechas">fechas</a>
+        <a href="#ep">te perdiste todo</a>
+        <a href="https://www.instagram.com/ficcionesbanda/" target="_blank" rel="noopener">instagram</a>
+      </nav>
+    </header>
+
+    <section id="fechas" class="bloque">
+      <h2>fechas</h2>
+      <ol id="proximas" class="fechas"></ol>
+      <details id="pasadas-caja" class="pasadas" hidden>
+        <summary>fechas pasadas</summary>
+        <ol id="pasadas" class="fechas"></ol>
+      </details>
+    </section>
+
+    <section id="ep" class="bloque ep">
+      <h2>te perdiste todo</h2>
+      <div class="ep-grilla">
+        <a class="tapa" href="https://fficciones.bandcamp.com/album/te-perdiste-todo" target="_blank" rel="noopener">
+          <img src="img/te-perdiste-todo.jpg" alt="tapa de «te perdiste todo»: una casa de noche con una ventana prendida" width="600" height="600">
+        </a>
+        <div class="ep-texto">
+          <p class="chico">ep · 4 temas · 13.11.2025</p>
+          <p>un ep con mucho amor para los amigos que siempre están.</p>
+          <ol class="temas">
+            <li><span>sala de espera</span><i>4:41</i></li>
+            <li><span>no tengas miedo</span><i>4:05</i></li>
+            <li><span>helvetica</span><i>4:28</i></li>
+            <li><span>espero que lo entiendas</span><i>6:25</i></li>
+          </ol>
+          <p class="links">
+            <a href="https://onerpm.link/teperdistetodoficciones" target="_blank" rel="noopener">escuchalo donde quieras ↗</a>
+            <a href="https://fficciones.bandcamp.com/album/te-perdiste-todo" target="_blank" rel="noopener">bandcamp ↗</a>
+          </p>
+          <iframe class="player" title="te perdiste todo en bandcamp" loading="lazy"
+        src="https://bandcamp.com/EmbeddedPlayer/album=993086260/size=large/bgcol=1d1f4b/linkcol=b9dcae/artwork=none/tracklist=false/"
+        seamless></iframe>
+        </div>
+      </div>
+
+    </section>
+
+    <footer class="pie">
+      <p class="links">
+        <a href="https://www.instagram.com/ficcionesbanda/" target="_blank" rel="noopener">instagram</a>
+        <a href="https://www.youtube.com/@ficcionesbanda" target="_blank" rel="noopener">youtube</a>
+        <a href="https://fficciones.bandcamp.com/" target="_blank" rel="noopener">bandcamp</a>
+      </p>
+      <p class="chico abajo"><span>ficciones · mar del plata</span><span>todo pasa por algo.</span></p>
+    </footer>
+  </div>
+
+  <script src="fechas.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
