@@ -3,6 +3,15 @@
    Cada disco es un capítulo con su propia piel: «te perdiste todo» usa el azul
    del marco de su tapa y el verde de la foto nocturna. */
 
+/* la letra de la banda: Blackadder ITC. Se usa la instalada en la compu o el archivo de fuentes/ */
+@font-face {
+  font-family: 'Blackadder ficciones';
+  src: local('Blackadder ITC'), local('BlackadderITC-Regular'),
+       url('fuentes/blackadder.woff2') format('woff2'),
+       url('fuentes/blackadder.ttf') format('truetype');
+  font-display: swap;
+}
+
 :root {
   --fondo: #0c0d14;
   --texto: #d9d9de;
@@ -62,10 +71,8 @@ a:hover { border-color: currentColor; }
 .portada .arriba { margin-bottom: auto; }
 .nombre {
   margin: 0;
-  font: italic 400 clamp(92px, 23vw, 236px)/.8 var(--serif);
-  letter-spacing: -.025em;
+  font: 400 clamp(96px, 24vw, 250px)/.85 'Blackadder ficciones', var(--serif);
   color: #b4b4ba;
-  filter: url(#gastado);
 }
 .menu { display: flex; flex-wrap: wrap; gap: 8px 24px; margin-top: 30px; font-size: 15px; }
 
@@ -148,7 +155,7 @@ h2 {
 .temas span { flex: 1; }
 .temas i { font-style: normal; color: var(--tenue); font-size: 13px; font-variant-numeric: tabular-nums; }
 .links { display: flex; flex-wrap: wrap; gap: 10px 22px; margin: 0; }
-.player { display: block; width: 100%; height: 120px; border: 0; margin-top: 24px; }
+.player { display: block; width: 100%; height: 152px; border: 0; border-radius: 12px; margin-top: 24px; }
 
 /* ---------- pie ---------- */
 .pie { padding-top: 34px; padding-bottom: 30px; }

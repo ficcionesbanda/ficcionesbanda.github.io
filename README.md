@@ -47,7 +47,7 @@ La base de la página es neutra (negro y grises) para que sirva en cualquier eta
 
 ## Verla
 
-Abrí `index.html` en el navegador. El reproductor de Bandcamp solo carga cuando la página está publicada o servida por http, no al abrir el archivo directo.
+Abrí `index.html` en el navegador. El reproductor de Spotify solo carga cuando la página está publicada o servida por http, no al abrir el archivo directo.
 
 ## Archivos
 
