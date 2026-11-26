@@ -71,6 +71,8 @@ a:hover { border-color: currentColor; }
   mask: url(img/logo.png) no-repeat left center / contain;
 }
 .menu { display: flex; flex-wrap: wrap; gap: 8px 24px; margin-top: 30px; font-size: 15px; }
+/* deja aire debajo para que el logo quede más arriba en la portada */
+.portada .menu { margin-bottom: clamp(30px, 14vh, 150px); }
 
 /* ---------- bloques ---------- */
 .bloque { padding-bottom: clamp(70px, 11vw, 120px); }
