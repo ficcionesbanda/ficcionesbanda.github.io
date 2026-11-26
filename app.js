@@ -41,3 +41,33 @@ function dibujarFechas() {
 }
 
 dibujarFechas();
+
+// Merch de merch.js
+const INSTAGRAM = 'https://www.instagram.com/ficcionesbanda/';
+
+function dibujarMerch() {
+  const lista = (window.MERCH ?? []).filter((m) => m && m.nombre);
+  const el = document.getElementById('lista-merch');
+  if (!lista.length) {
+    el.innerHTML = `<li class="vacio">pronto. mientras tanto, preguntanos por <a href="${INSTAGRAM}" target="_blank" rel="noopener">instagram</a>.</li>`;
+    return;
+  }
+  el.innerHTML = lista.map((m) => {
+    const link = m.link || INSTAGRAM;
+    const foto = m.foto
+      ? `<a class="foto" href="${esc(link)}" target="_blank" rel="noopener"><img src="${esc(m.foto)}" alt="${esc(m.nombre)}" loading="lazy"></a>`
+      : '';
+    const accion = m.agotado
+      ? '<span class="etiqueta">agotado</span>'
+      : `<a class="comprar" href="${esc(link)}" target="_blank" rel="noopener">${m.link ? 'comprar ↗' : 'pedilo por instagram ↗'}</a>`;
+    return `<li class="prenda${m.agotado ? ' agotado' : ''}">
+      ${foto}
+      <b>${esc(m.nombre)}</b>
+      ${m.precio ? `<span class="precio">${esc(m.precio)}</span>` : ''}
+      ${m.detalle ? `<small>${esc(m.detalle)}</small>` : ''}
+      ${accion}
+    </li>`;
+  }).join('');
+}
+
+dibujarMerch();
