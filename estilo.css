@@ -171,7 +171,7 @@ h2 {
   body { font-size: 16px; }
   .portada { min-height: 72vh; padding-top: 22px; }
   /* en el celu el logo baja, para que no quede pegado arriba */
-  .portada .arriba { margin-bottom: clamp(100px, 20vh, 170px); }
+  .portada .arriba { margin-bottom: clamp(140px, 27vh, 230px); }
   .ep-grilla { grid-template-columns: minmax(0, 1fr); }
   .ep .abajo span:last-child { display: none; }
   .fecha { grid-template-columns: 70px minmax(0, 1fr); gap: 12px; }
