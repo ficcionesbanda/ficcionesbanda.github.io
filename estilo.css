@@ -171,7 +171,7 @@ h2 {
   body { font-size: 16px; }
   /* en el celu la portada mide lo que ocupa: el logo bajo, el menú cerca y sin negro de sobra */
   .portada { min-height: 0; padding-top: 22px; padding-bottom: 52px; }
-  .portada .arriba { margin-bottom: clamp(140px, 27vh, 230px); }
+  .portada .arriba { margin-bottom: clamp(100px, 15vh, 140px); }
   .portada .menu { margin-top: 44px; }
   .ep-grilla { grid-template-columns: minmax(0, 1fr); }
   .ep .abajo span:last-child { display: none; }
