@@ -39,7 +39,7 @@ window.MERCH = [
 ];
 ```
 
-Mientras la lista esté vacía, la sección dice «pronto».
+Mientras la lista esté vacía, la sección «merch» y su link del menú no aparecen. Lo mismo pasa con «fechas» si no hay ninguna cargada.
 
 ## La estética
 
